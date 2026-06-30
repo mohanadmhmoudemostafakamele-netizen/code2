@@ -1,0 +1,107 @@
+:root {
+    --dark: #19283f;
+    --green: #33d1cc;
+    --red: #ff3150;
+    --yellow: #ffc107;
+    --section:#eff7fa;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+
+}
+
+/* start nav */
+nav {
+    background-color: var(--dark);
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: white;
+}
+
+.navbar-light .navbar-nav .nav-link.active,
+.navbar-light .navbar-nav .show>.nav-link {
+    color: var(--green);
+}
+
+.navbar-light .navbar-nav .nav-link:focus,
+.navbar-light .navbar-nav .nav-link:hover {
+    color: var(--green);
+}
+
+.search {
+    color: var(--green);
+    border-left: 1px solid var(--green);
+}
+
+.navbar-light .navbar-toggler-icon {
+    color: white;
+}
+
+.navbar-light .navbar-toggler {
+    color: white;
+}
+
+.main-btn {
+    background-color: var(--red);
+    color: var(--yellow);
+    padding: 0.5rem 1rem;
+}
+
+/* End Nav */
+
+/* start landing */
+.landing{
+    background-color: var(--dark);
+    min-height: calc(100vh - 70px);
+    position: relative;
+
+
+}
+.content{
+    position: absolute;
+    top: 40%;
+}
+
+.landing h1{
+    color: white;
+}
+
+
+/* end landing */
+
+.main-title::after{
+    content:'';
+    width: 120px;
+    height: 2px;
+    background-color: var(--green);
+    position: absolute;
+    bottom: -20px;
+    left:50%;
+    transform: translateX(-50%); 
+}
+
+.feature .icon-holder{
+    height: 200px;
+}
+
+.feature .icon-holder svg{
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.feature .icon-holder .number{
+    font-size: 12rem;
+    color: var(--section);
+}
+ 
+.feature .icon-holder .icon{
+    color: var(--green);
+    font-size: 4rem;
+}
+
+.feature .feet h4{
+    color: var(--yellow);
+}
+

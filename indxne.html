@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.min.css">
+
+  <title>المهندس مهند محمود مصطفى</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url("imgs/work-05.jpg");
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    /* Navbar */
+    .bg-dark {
+      background-color: rgba(0,0,0,0.85) !important;
+    }
+
+    .navbar-dark .navbar-brand {
+      color: teal;
+      font-weight: bold;
+    }
+
+    .navbar-dark .navbar-nav .nav-link {
+      color: rgb(135, 24, 213);
+    }
+
+    /* Sections */
+    section {
+      position: relative;
+      padding: 80px 0;
+      color: white;
+    }
+
+    /* تخفيف الخلفية بدل ما تغطي المحتوى */
+    section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.25);
+    }
+
+    section > * {
+      position: relative;
+      z-index: 2;
+    }
+
+    /* HERO */
+    .hero {
+      background-image: url("imgs/team-4.png");
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      text-align: center;
+      padding: 140px 20px;
+    }
+
+    .hero h1 {
+      font-size: 45px;
+      font-weight: bold;
+      color: teal;
+    }
+
+    /* ABOUT */
+    #about {
+      background-image: url("imgs/team-2.png");
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    /* SERVICES */
+    #services {
+      background-image: url("imgs/team-3.png");
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    /* CONTACT */
+    #contact {
+      background-image: url("imgs/work-05.jpg");
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    /* CARDS (إظهار الكلام بوضوح) */
+    .card {
+      background: rgba(255,255,255,0.92);
+      color: #000;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+      font-weight: bold;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(to right, #111, #222);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">👨‍💻 مهند AI</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">عنّي</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">الخدمات</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">تواصل</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1>المهندس مهند محمود مصطفى</h1>
+  <p class="lead">مبرمج و مطور AI و Frontend Developer</p>
+  <button class="btn btn-light btn-lg mt-3">ابدأ الآن</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">من أنا</h2>
+    <p class="text-center">
+      أنا مهندس مهتم بمجال البرمجة والذكاء الاصطناعي وتطوير الويب، وأسعى لبناء مشاريع قوية وحديثة باستخدام أحدث التقنيات.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <h2 class="section-title">الخدمات</h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card shadow p-3 text-center">
+          <i class="fa-solid fa-code fa-2x mb-3 text-primary"></i>
+          <h5>تطوير مواقع</h5>
+          <p>تصميم مواقع احترافية باستخدام HTML و Bootstrap</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow p-3 text-center">
+          <i class="fa-solid fa-brain fa-2x mb-3 text-success"></i>
+          <h5>ذكاء اصطناعي</h5>
+          <p>بناء مشاريع AI وتحليل البيانات</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow p-3 text-center">
+          <i class="fa-solid fa-mobile-screen fa-2x mb-3 text-danger"></i>
+          <h5>تصميم حديث</h5>
+          <p>واجهات UI/UX حديثة وسريعة</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title">تواصل معي</h2>
+
+    <form class="col-md-6 mx-auto">
+      <input class="form-control mb-3" placeholder="الاسم">
+      <input class="form-control mb-3" placeholder="الإيميل">
+      <textarea class="form-control mb-3" placeholder="رسالتك"></textarea>
+      <button class="btn btn-primary w-100">إرسال</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+01068151437
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
